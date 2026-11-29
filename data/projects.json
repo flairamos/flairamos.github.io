@@ -1,46 +1,34 @@
 {
-  "generatedAt": "2026-11-29T07:29:05.792Z",
+  "generatedAt": "2026-11-29T20:32:07.023Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
     {
-      "name": "PgPilot",
-      "description": "",
-      "html_url": "https://github.com/flairamos/PgPilot",
+      "name": "lumen",
+      "description": "Lumen is a minimal, keyboard-first Go desktop code editor for Windows, built with Gio. The editor stays full-width while every panel is an overlay; it ships with gopls LSP, Delve debugging, a ConPTY terminal, Git status, code folding and fast fuzzy search.",
+      "html_url": "https://github.com/flairamos/lumen",
       "homepage": null,
-      "language": null,
+      "language": "Go",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-29T02:49:11Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": null,
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-11-28T20:03:38Z",
-      "topics": [],
-      "license": null,
-      "fork": false
-    },
-    {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-28T11:59:07Z",
-      "topics": [],
+      "pushed_at": "2026-11-29T14:11:40Z",
+      "topics": [
+        "code-editor",
+        "code-folding",
+        "dap",
+        "delve",
+        "desktop-app",
+        "developer-tools",
+        "gio",
+        "git",
+        "go",
+        "gopls",
+        "gui",
+        "lsp",
+        "syntax-highlighting",
+        "terminal",
+        "text-editor",
+        "windows"
+      ],
       "license": {
         "spdx_id": "MIT",
         "name": "MIT License"
@@ -55,7 +43,7 @@
       "language": "Go",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-11-28T03:21:26Z",
+      "pushed_at": "2026-11-29T13:44:51Z",
       "topics": [
         "android",
         "cli",
@@ -79,6 +67,68 @@
         "spdx_id": "AGPL-3.0",
         "name": "GNU Affero General Public License v3.0"
       },
+      "fork": false
+    },
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T12:11:18Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "PgPilot",
+      "description": "轻量级 PostgreSQL 桌面客户端：对象浏览、SQL 编辑、数据网格、结构设计、SQL/CSV 导入导出、整库备份与角色权限查看。基于 Wails + Go + Svelte。",
+      "html_url": "https://github.com/flairamos/PgPilot",
+      "homepage": "https://github.com/flairamos/PgPilot",
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T11:39:09Z",
+      "topics": [
+        "database",
+        "database-client",
+        "database-management",
+        "desktop-app",
+        "developer-tools",
+        "golang",
+        "gui",
+        "monaco-editor",
+        "postgres",
+        "postgresql",
+        "sql-client",
+        "sql-editor",
+        "svelte",
+        "typescript",
+        "wails",
+        "windows"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": null,
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-11-29T07:29:07Z",
+      "topics": [],
+      "license": null,
       "fork": false
     },
     {
@@ -119,39 +169,6 @@
         "markdown",
         "markdown-editor",
         "vditor"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "lumen",
-      "description": "Lumen is a minimal, keyboard-first Go desktop code editor for Windows, built with Gio. The editor stays full-width while every panel is an overlay; it ships with gopls LSP, Delve debugging, a ConPTY terminal, Git status, code folding and fast fuzzy search.",
-      "html_url": "https://github.com/flairamos/lumen",
-      "homepage": null,
-      "language": "Go",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-27T01:44:53Z",
-      "topics": [
-        "code-editor",
-        "code-folding",
-        "dap",
-        "delve",
-        "desktop-app",
-        "developer-tools",
-        "gio",
-        "git",
-        "go",
-        "gopls",
-        "gui",
-        "lsp",
-        "syntax-highlighting",
-        "terminal",
-        "text-editor",
-        "windows"
       ],
       "license": {
         "spdx_id": "MIT",
@@ -206,7 +223,7 @@
       "html_url": "https://github.com/flairamos/RedisLens",
       "homepage": "https://flairamos.github.io/RedisLens/",
       "language": "Vue",
-      "stargazers_count": 0,
+      "stargazers_count": 1,
       "forks_count": 0,
       "pushed_at": "2026-11-26T03:31:11Z",
       "topics": [
