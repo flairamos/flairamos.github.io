@@ -1,7 +1,68 @@
 {
-  "generatedAt": "2026-11-30T08:24:11.271Z",
+  "generatedAt": "2026-12-01T02:05:08.926Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "SailMark",
+      "description": "A lightweight, Typora-like Markdown editor built with Go and Gio. Click a paragraph to edit its source in place; click away to render.",
+      "html_url": "https://github.com/flairamos/SailMark",
+      "homepage": null,
+      "language": "Go",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2026-12-01T01:45:37Z",
+      "topics": [
+        "gio",
+        "gioui",
+        "go",
+        "markdown",
+        "markdown-editor",
+        "vditor"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "dsh-hub",
+      "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
+      "html_url": "https://github.com/flairamos/dsh-hub",
+      "homepage": "https://flairamos.github.io/dsh-hub/",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-30T15:41:57Z",
+      "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-11-30T13:59:07Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
     {
       "name": "flairamos.github.io",
       "description": "amos's personal blog",
@@ -10,7 +71,7 @@
       "language": "CSS",
       "stargazers_count": 1,
       "forks_count": 0,
-      "pushed_at": "2026-11-29T20:32:08Z",
+      "pushed_at": "2026-11-30T08:24:12Z",
       "topics": [],
       "license": null,
       "fork": false
@@ -83,22 +144,6 @@
       "fork": false
     },
     {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-29T12:11:18Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
       "name": "PgPilot",
       "description": "轻量级 PostgreSQL 桌面客户端：对象浏览、SQL 编辑、数据网格、结构设计、SQL/CSV 导入导出、整库备份与角色权限查看。基于 Wails + Go + Svelte。",
       "html_url": "https://github.com/flairamos/PgPilot",
@@ -124,51 +169,6 @@
         "typescript",
         "wails",
         "windows"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "dsh-hub",
-      "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
-      "html_url": "https://github.com/flairamos/dsh-hub",
-      "homepage": "https://flairamos.github.io/dsh-hub/",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-27T11:20:39Z",
-      "topics": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "dsh-plugin-market",
-        "dsh-plugins"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "SailMark",
-      "description": "A lightweight, Typora-like Markdown editor built with Go and Gio. Click a paragraph to edit its source in place; click away to render.",
-      "html_url": "https://github.com/flairamos/SailMark",
-      "homepage": null,
-      "language": "Go",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-11-27T09:08:16Z",
-      "topics": [
-        "gio",
-        "gioui",
-        "go",
-        "markdown",
-        "markdown-editor",
-        "vditor"
       ],
       "license": {
         "spdx_id": "MIT",
