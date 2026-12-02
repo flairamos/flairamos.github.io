@@ -1,7 +1,105 @@
 {
-  "generatedAt": "2026-12-01T02:05:08.926Z",
+  "generatedAt": "2026-12-02T02:31:57.558Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-01T21:32:02Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "slideshoot",
+      "description": "纯 Go + Win32 实现的 Windows 截图工具：截图标注 / 贴图等比例缩放 / 滚动长截图 / GIF 录屏，零第三方依赖单文件 exe",
+      "html_url": "https://github.com/flairamos/slideshoot",
+      "homepage": "https://github.com/flairamos/slideshoot/releases/latest",
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-01T07:36:59Z",
+      "topics": [
+        "annotation",
+        "clipboard",
+        "desktop-app",
+        "dpi-aware",
+        "gif-recorder",
+        "golang",
+        "long-screenshot",
+        "no-dependencies",
+        "screen-capture",
+        "screenshot",
+        "screenshot-tool",
+        "scrolling-screenshot",
+        "snipaste",
+        "snipping-tool",
+        "tray",
+        "win32",
+        "windows"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "infobox",
+      "description": "Android 碰一碰社交名片 · Go + Wails v3 · NFC + BLE 10m radar · 微信/微博/抖音/快手/X 深链",
+      "html_url": "https://github.com/flairamos/infobox",
+      "homepage": null,
+      "language": "Java",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-01T03:24:01Z",
+      "topics": [
+        "android",
+        "ble",
+        "bluetooth-le",
+        "deep-link",
+        "digital-business-card",
+        "douyin",
+        "go",
+        "golang",
+        "kuaishou",
+        "mobile-app",
+        "nfc",
+        "proximity",
+        "radar",
+        "social-card",
+        "wails",
+        "wails-v3",
+        "wechat",
+        "weibo"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-01T02:05:10Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "SailMark",
       "description": "A lightweight, Typora-like Markdown editor built with Go and Gio. Click a paragraph to edit its source in place; click away to render.",
@@ -45,35 +143,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-30T13:59:07Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": null,
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-11-30T08:24:12Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
