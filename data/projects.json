@@ -1,7 +1,35 @@
 {
-  "generatedAt": "2026-12-02T02:31:57.558Z",
+  "generatedAt": "2026-12-03T07:22:56.302Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "GuluPet",
+      "description": "Windows 桌面宠物：闹钟 / 番茄钟 / 待办 / 文件整理 / 截图长图 GIF / 形象工坊。全离线、零服务端、单文件运行。",
+      "html_url": "https://github.com/flairamos/GuluPet",
+      "homepage": null,
+      "language": "C#",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-03T03:23:59Z",
+      "topics": [
+        "desktop-app",
+        "desktop-pet",
+        "dotnet",
+        "msi",
+        "offline-first",
+        "pomodoro",
+        "productivity",
+        "screenshot",
+        "single-file",
+        "windows",
+        "wpf"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "fork": false
+    },
     {
       "name": "container-hub",
       "description": "Collecting awesome sites",
@@ -10,7 +38,7 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-01T21:32:02Z",
+      "pushed_at": "2026-12-03T02:39:35Z",
       "topics": [],
       "license": {
         "spdx_id": "MIT",
@@ -26,7 +54,7 @@
       "language": "Go",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-01T07:36:59Z",
+      "pushed_at": "2026-12-02T03:46:22Z",
       "topics": [
         "annotation",
         "clipboard",
@@ -50,6 +78,19 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-02T02:31:58Z",
+      "topics": [],
+      "license": null,
       "fork": false
     },
     {
@@ -85,19 +126,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-01T02:05:10Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
