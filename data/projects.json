@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-04T07:56:55.092Z",
+  "generatedAt": "2026-12-04T20:51:33.953Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-04T07:56:56Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "GuluPet",
       "description": "Windows 桌面宠物：闹钟 / 番茄钟 / 待办 / 文件整理 / 截图长图 GIF / 形象工坊。全离线、零服务端、单文件运行。",
@@ -108,19 +121,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-03T07:22:57Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
