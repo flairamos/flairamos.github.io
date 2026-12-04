@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T07:22:56.302Z",
+  "generatedAt": "2026-12-04T07:56:55.092Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
     {
@@ -10,7 +10,7 @@
       "language": "C#",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-03T03:23:59Z",
+      "pushed_at": "2026-12-04T06:35:25Z",
       "topics": [
         "desktop-app",
         "desktop-pet",
@@ -38,12 +38,89 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-03T02:39:35Z",
+      "pushed_at": "2026-12-04T04:32:52Z",
       "topics": [],
       "license": {
         "spdx_id": "MIT",
         "name": "MIT License"
       },
+      "fork": false
+    },
+    {
+      "name": "Manis",
+      "description": "Self-hosted remote desktop for Windows in pure Go: P2P QUIC direct connection with no relay, MJPEG screen streaming, mouse/keyboard, clipboard, file transfer and a local web UI.",
+      "html_url": "https://github.com/flairamos/Manis",
+      "homepage": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-04T04:07:26Z",
+      "topics": [
+        "clipboard",
+        "file-transfer",
+        "golang",
+        "mjpeg",
+        "nat-traversal",
+        "p2p",
+        "quic",
+        "remote-control",
+        "remote-desktop",
+        "screen-sharing",
+        "self-hosted",
+        "stun",
+        "tls",
+        "windows"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "lumen",
+      "description": "Lumen is a minimal, keyboard-first Go desktop code editor for Windows, built with Gio. The editor stays full-width while every panel is an overlay; it ships with gopls LSP, Delve debugging, a ConPTY terminal, Git status, code folding and fast fuzzy search.",
+      "html_url": "https://github.com/flairamos/lumen",
+      "homepage": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-03T09:32:09Z",
+      "topics": [
+        "code-editor",
+        "code-folding",
+        "dap",
+        "delve",
+        "desktop-app",
+        "developer-tools",
+        "gio",
+        "git",
+        "go",
+        "gopls",
+        "gui",
+        "lsp",
+        "syntax-highlighting",
+        "terminal",
+        "text-editor",
+        "windows"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-03T07:22:57Z",
+      "topics": [],
+      "license": null,
       "fork": false
     },
     {
@@ -78,19 +155,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-02T02:31:58Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
@@ -166,39 +230,6 @@
         "dsh-plugin",
         "dsh-plugin-market",
         "dsh-plugins"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "lumen",
-      "description": "Lumen is a minimal, keyboard-first Go desktop code editor for Windows, built with Gio. The editor stays full-width while every panel is an overlay; it ships with gopls LSP, Delve debugging, a ConPTY terminal, Git status, code folding and fast fuzzy search.",
-      "html_url": "https://github.com/flairamos/lumen",
-      "homepage": null,
-      "language": "Go",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-29T14:11:40Z",
-      "topics": [
-        "code-editor",
-        "code-folding",
-        "dap",
-        "delve",
-        "desktop-app",
-        "developer-tools",
-        "gio",
-        "git",
-        "go",
-        "gopls",
-        "gui",
-        "lsp",
-        "syntax-highlighting",
-        "terminal",
-        "text-editor",
-        "windows"
       ],
       "license": {
         "spdx_id": "MIT",
