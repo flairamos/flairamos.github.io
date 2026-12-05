@@ -1,7 +1,44 @@
 {
-  "generatedAt": "2026-12-05T07:46:59.444Z",
+  "generatedAt": "2026-12-05T20:30:13.431Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "dsh-session-del",
+      "description": "DeepSeek Harness plugin: delete archived Sessions and stale scratch files through a restorable trash.",
+      "html_url": "https://github.com/flairamos/dsh-session-del",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-05T16:29:23Z",
+      "topics": [
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugin-session-cleanup",
+        "dsh-plugins"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-05T12:14:59Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
     {
       "name": "flairamos.github.io",
       "description": "amos's personal blog",
@@ -10,7 +47,7 @@
       "language": "CSS",
       "stargazers_count": 1,
       "forks_count": 0,
-      "pushed_at": "2026-12-04T20:51:35Z",
+      "pushed_at": "2026-12-05T07:47:00Z",
       "topics": [],
       "license": null,
       "fork": false
@@ -40,22 +77,6 @@
       "license": {
         "spdx_id": "Apache-2.0",
         "name": "Apache License 2.0"
-      },
-      "fork": false
-    },
-    {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-04T04:32:52Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
       },
       "fork": false
     },
@@ -434,24 +455,6 @@
       "forks_count": 0,
       "pushed_at": "2026-11-07T18:42:36Z",
       "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "dsh-session-del",
-      "description": "DeepSeek Harness plugin: delete archived Sessions and stale scratch files through a restorable trash.",
-      "html_url": "https://github.com/flairamos/dsh-session-del",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-11-07T17:46:15Z",
-      "topics": [
-        "dsh-plugin-session-cleanup"
-      ],
       "license": {
         "spdx_id": "MIT",
         "name": "MIT License"
