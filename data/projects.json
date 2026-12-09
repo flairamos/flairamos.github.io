@@ -1,7 +1,48 @@
 {
-  "generatedAt": "2026-12-08T18:28:01.107Z",
+  "generatedAt": "2026-12-09T11:23:37.381Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "GuluPet",
+      "description": "Windows 桌面宠物：闹钟 / 番茄钟 / 待办 / 文件整理 / 截图长图 GIF / 形象工坊。全离线、零服务端、单文件运行。",
+      "html_url": "https://github.com/flairamos/GuluPet",
+      "homepage": null,
+      "language": "C#",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-09T00:52:49Z",
+      "topics": [
+        "desktop-app",
+        "desktop-pet",
+        "dotnet",
+        "msi",
+        "offline-first",
+        "pomodoro",
+        "productivity",
+        "screenshot",
+        "single-file",
+        "windows",
+        "wpf"
+      ],
+      "license": {
+        "spdx_id": "Apache-2.0",
+        "name": "Apache License 2.0"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-08T18:28:02Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "container-hub",
       "description": "Collecting awesome sites",
@@ -16,19 +57,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-08T02:00:12Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
@@ -71,34 +99,6 @@
       "license": {
         "spdx_id": "MIT",
         "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "GuluPet",
-      "description": "Windows 桌面宠物：闹钟 / 番茄钟 / 待办 / 文件整理 / 截图长图 GIF / 形象工坊。全离线、零服务端、单文件运行。",
-      "html_url": "https://github.com/flairamos/GuluPet",
-      "homepage": null,
-      "language": "C#",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-04T06:35:25Z",
-      "topics": [
-        "desktop-app",
-        "desktop-pet",
-        "dotnet",
-        "msi",
-        "offline-first",
-        "pomodoro",
-        "productivity",
-        "screenshot",
-        "single-file",
-        "windows",
-        "wpf"
-      ],
-      "license": {
-        "spdx_id": "Apache-2.0",
-        "name": "Apache License 2.0"
       },
       "fork": false
     },
