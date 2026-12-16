@@ -1,7 +1,36 @@
 {
-  "generatedAt": "2026-12-15T13:56:49.552Z",
+  "generatedAt": "2026-12-16T08:34:48.793Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-15T23:27:30Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-15T13:56:50Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "dsh-hub",
       "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
@@ -22,35 +51,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-14T19:39:21Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-14T14:06:50Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
