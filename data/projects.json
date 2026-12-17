@@ -1,7 +1,58 @@
 {
-  "generatedAt": "2026-12-17T05:53:09.927Z",
+  "generatedAt": "2026-12-17T13:06:14.112Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-17T10:05:09Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "dsh-hub",
+      "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
+      "html_url": "https://github.com/flairamos/dsh-hub",
+      "homepage": "https://flairamos.github.io/dsh-hub/",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2026-12-17T06:22:37Z",
+      "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-17T05:53:10Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "GuluPet",
       "description": "Windows 桌面宠物：闹钟 / 番茄钟 / 待办 / 文件整理 / 截图长图 GIF / 形象工坊。全离线、零服务端、单文件运行。",
@@ -27,57 +78,6 @@
       "license": {
         "spdx_id": "Apache-2.0",
         "name": "Apache License 2.0"
-      },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-16T21:04:30Z",
-      "topics": [],
-      "license": null,
-      "fork": false
-    },
-    {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-16T14:37:10Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "dsh-hub",
-      "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
-      "html_url": "https://github.com/flairamos/dsh-hub",
-      "homepage": "https://flairamos.github.io/dsh-hub/",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-14T21:05:02Z",
-      "topics": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "dsh-plugin-market",
-        "dsh-plugins"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
       },
       "fork": false
     },
