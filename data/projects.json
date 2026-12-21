@@ -1,18 +1,27 @@
 {
-  "generatedAt": "2026-12-21T05:41:40.514Z",
+  "generatedAt": "2026-12-21T15:23:21.043Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
     {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-20T21:37:25Z",
-      "topics": [],
-      "license": null,
+      "name": "dsh-hub",
+      "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
+      "html_url": "https://github.com/flairamos/dsh-hub",
+      "homepage": "https://flairamos.github.io/dsh-hub/",
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 1,
+      "pushed_at": "2026-12-21T12:20:35Z",
+      "topics": [
+        "deepseek-harness",
+        "deepseek-harness-plugin",
+        "dsh-plugin",
+        "dsh-plugin-market",
+        "dsh-plugins"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
       "fork": false
     },
     {
@@ -23,12 +32,25 @@
       "language": "JavaScript",
       "stargazers_count": 0,
       "forks_count": 0,
-      "pushed_at": "2026-12-20T09:34:13Z",
+      "pushed_at": "2026-12-21T10:53:05Z",
       "topics": [],
       "license": {
         "spdx_id": "MIT",
         "name": "MIT License"
       },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-21T05:41:41Z",
+      "topics": [],
+      "license": null,
       "fork": false
     },
     {
@@ -72,28 +94,6 @@
         "dsh",
         "dsh-plugin",
         "dsh-plugin-session-cleanup",
-        "dsh-plugins"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "dsh-hub",
-      "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
-      "html_url": "https://github.com/flairamos/dsh-hub",
-      "homepage": "https://flairamos.github.io/dsh-hub/",
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 1,
-      "pushed_at": "2026-12-17T06:22:37Z",
-      "topics": [
-        "deepseek-harness",
-        "deepseek-harness-plugin",
-        "dsh-plugin",
-        "dsh-plugin-market",
         "dsh-plugins"
       ],
       "license": {
