@@ -1,7 +1,92 @@
 {
-  "generatedAt": "2026-12-25T06:00:22.159Z",
+  "generatedAt": "2026-12-25T13:47:40.400Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "container-hub",
+      "description": "Collecting awesome sites",
+      "html_url": "https://github.com/flairamos/container-hub",
+      "homepage": null,
+      "language": "JavaScript",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T10:48:04Z",
+      "topics": [],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "lumen",
+      "description": "Lumen is a minimal, keyboard-first Go desktop code editor for Windows, built with Gio. The editor stays full-width while every panel is an overlay; it ships with gopls LSP, Delve debugging, a ConPTY terminal, Git status, code folding and fast fuzzy search.",
+      "html_url": "https://github.com/flairamos/lumen",
+      "homepage": null,
+      "language": "Go",
+      "stargazers_count": 0,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T09:58:29Z",
+      "topics": [
+        "code-editor",
+        "code-folding",
+        "dap",
+        "delve",
+        "desktop-app",
+        "developer-tools",
+        "gio",
+        "git",
+        "go",
+        "gopls",
+        "gui",
+        "lsp",
+        "syntax-highlighting",
+        "terminal",
+        "text-editor",
+        "windows"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "SailMark",
+      "description": "A lightweight, Typora-like Markdown editor built with Go and Gio. Click a paragraph to edit its source in place; click away to render.",
+      "html_url": "https://github.com/flairamos/SailMark",
+      "homepage": null,
+      "language": "Go",
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T08:07:36Z",
+      "topics": [
+        "gio",
+        "gioui",
+        "go",
+        "markdown",
+        "markdown-editor",
+        "vditor"
+      ],
+      "license": {
+        "spdx_id": "MIT",
+        "name": "MIT License"
+      },
+      "fork": false
+    },
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-25T06:00:23Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "GuluPet",
       "description": "Windows 桌面宠物：闹钟 / 番茄钟 / 待办 / 文件整理 / 截图长图 GIF / 形象工坊。全离线、零服务端、单文件运行。",
@@ -27,58 +112,6 @@
       "license": {
         "spdx_id": "Apache-2.0",
         "name": "Apache License 2.0"
-      },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-24T22:55:40Z",
-      "topics": [],
-      "license": null,
-      "fork": false
-    },
-    {
-      "name": "container-hub",
-      "description": "Collecting awesome sites",
-      "html_url": "https://github.com/flairamos/container-hub",
-      "homepage": null,
-      "language": "JavaScript",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-24T10:40:46Z",
-      "topics": [],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "SailMark",
-      "description": "A lightweight, Typora-like Markdown editor built with Go and Gio. Click a paragraph to edit its source in place; click away to render.",
-      "html_url": "https://github.com/flairamos/SailMark",
-      "homepage": null,
-      "language": "Go",
-      "stargazers_count": 2,
-      "forks_count": 0,
-      "pushed_at": "2026-12-22T07:45:52Z",
-      "topics": [
-        "gio",
-        "gioui",
-        "go",
-        "markdown",
-        "markdown-editor",
-        "vditor"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
       },
       "fork": false
     },
@@ -148,39 +181,6 @@
         "self-hosted",
         "stun",
         "tls",
-        "windows"
-      ],
-      "license": {
-        "spdx_id": "MIT",
-        "name": "MIT License"
-      },
-      "fork": false
-    },
-    {
-      "name": "lumen",
-      "description": "Lumen is a minimal, keyboard-first Go desktop code editor for Windows, built with Gio. The editor stays full-width while every panel is an overlay; it ships with gopls LSP, Delve debugging, a ConPTY terminal, Git status, code folding and fast fuzzy search.",
-      "html_url": "https://github.com/flairamos/lumen",
-      "homepage": null,
-      "language": "Go",
-      "stargazers_count": 0,
-      "forks_count": 0,
-      "pushed_at": "2026-12-03T09:32:09Z",
-      "topics": [
-        "code-editor",
-        "code-folding",
-        "dap",
-        "delve",
-        "desktop-app",
-        "developer-tools",
-        "gio",
-        "git",
-        "go",
-        "gopls",
-        "gui",
-        "lsp",
-        "syntax-highlighting",
-        "terminal",
-        "text-editor",
         "windows"
       ],
       "license": {
