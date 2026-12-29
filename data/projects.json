@@ -1,7 +1,20 @@
 {
-  "generatedAt": "2026-12-28T22:28:52.713Z",
+  "generatedAt": "2026-12-29T07:08:24.225Z",
   "source": "https://api.github.com/users/flairamos/repos?per_page=100&sort=pushed",
   "projects": [
+    {
+      "name": "flairamos.github.io",
+      "description": "amos's personal blog",
+      "html_url": "https://github.com/flairamos/flairamos.github.io",
+      "homepage": "https://flairamos.github.io/",
+      "language": "CSS",
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "pushed_at": "2026-12-28T22:28:53Z",
+      "topics": [],
+      "license": null,
+      "fork": false
+    },
     {
       "name": "dsh-hub",
       "description": "Curated index of DeepSeek Harness (DSH) plugins that actually install — every repo is checked for a real dsh.bundle.patch and statically screened for risky install scripts. Updated weekly.",
@@ -38,19 +51,6 @@
         "spdx_id": "MIT",
         "name": "MIT License"
       },
-      "fork": false
-    },
-    {
-      "name": "flairamos.github.io",
-      "description": "amos's personal blog",
-      "html_url": "https://github.com/flairamos/flairamos.github.io",
-      "homepage": "https://flairamos.github.io/",
-      "language": "CSS",
-      "stargazers_count": 1,
-      "forks_count": 0,
-      "pushed_at": "2026-12-28T06:35:04Z",
-      "topics": [],
-      "license": null,
       "fork": false
     },
     {
